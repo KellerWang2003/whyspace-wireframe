@@ -60,7 +60,7 @@ const VARIANTS: { v: Variant; label: string; Icon?: typeof Check }[] = [
   { v: "default", label: "Confirm", Icon: Check },
   { v: "outline", label: "Talk it over" },
   { v: "secondary", label: "Reply" },
-  { v: "ghost", label: "Open in Duet", Icon: MessageCircle },
+  { v: "ghost", label: "Open in Bobbin", Icon: MessageCircle },
   { v: "link", label: "Copy as text" },
   { v: "destructive", label: "Delete", Icon: Trash2 },
 ]
@@ -197,7 +197,7 @@ export function ChoicesSection() {
         </div>
       </Group>
       <Group title="Radio">
-        <RadioGroup defaultValue={LEVELS[0].value} aria-label="When teammates ask your Duet" className="gap-3">
+        <RadioGroup defaultValue={LEVELS[0].value} aria-label="When teammates ask your Bobbin" className="gap-3">
           {LEVELS.map((l) => (
             <label key={l.value} className="flex items-center gap-2.5 text-sm"><RadioGroupItem value={l.value} />{l.label}</label>
           ))}
@@ -345,13 +345,13 @@ export function PeopleSection() {
       <Group title="Sizes">
         <Row className="items-end">{AVATAR_SIZES.map((s) => <Specimen key={s} name={s}><PersonAvatar id="MC" className={s} /></Specimen>)}</Row>
       </Group>
-      <Group title="Duet" note="Every Duet is a painted pebble at 45% pigment, the same paint as the rail's project tiles. A teammate's Duet carries their photo. Hover one: it hops and grins.">
+      <Group title="Bobbin" note="Every Bobbin is a painted pebble at 45% pigment, the same paint as the rail's project tiles. A teammate's Bobbin carries their photo. Hover one: it hops and grins.">
         <div className="flex flex-col gap-8">
         <Row className="items-end">
-          {["size-5", "size-6", "size-8", "size-14"].map((s) => <Specimen key={s} name={s} note={s === "size-5" ? "Your Duet" : undefined}><PersonAvatar id="MC" agent className={s} /></Specimen>)}
+          {["size-5", "size-6", "size-8", "size-14"].map((s) => <Specimen key={s} name={s} note={s === "size-5" ? "Your Bobbin" : undefined}><PersonAvatar id="MC" agent className={s} /></Specimen>)}
         </Row>
-        <Row>{["TR", "CH", "KL", "JK"].map((id) => <Specimen key={id} name={id} note={`${first(id)}’s Duet`}><PersonAvatar id={id} agent className="size-8" /></Specimen>)}</Row>
-        <Row><Specimen name="DuetFaceMaker" note="Your Duet, from the Duet list"><DuetFaceMaker /></Specimen></Row>
+        <Row>{["TR", "CH", "KL", "JK"].map((id) => <Specimen key={id} name={id} note={`${first(id)}’s Bobbin`}><PersonAvatar id={id} agent className="size-8" /></Specimen>)}</Row>
+        <Row><Specimen name="DuetFaceMaker" note="Your Bobbin, from the Bobbin list"><DuetFaceMaker /></Specimen></Row>
         </div>
       </Group>
       <Group title="No photo">

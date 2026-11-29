@@ -16,13 +16,13 @@ export const ILLO_COLORS = [
   { name: "Rose", hex: INK.rose, use: "Something is wrong or blocked" },
   { name: "Leaf", hex: INK.leaf, use: "Starting something" },
   { name: "Apricot", hex: INK.apricot, use: "People and rest" },
-  { name: "Sky", hex: INK.sky, use: "Your Duet and AI tools" },
+  { name: "Sky", hex: INK.sky, use: "Your Bobbin and AI tools" },
 ] as const
 
 export const ILLO_RULES = [
   "Art only in rare moments: a first visit, an empty page, something going wrong. Places where work happens stay plain.",
   "One piece per screen at most, never inside a list, a chat or a table.",
-  "A person only when the moment is about you, your Duet, or resting. Moments about the space or the work get just the ribbon.",
+  "A person only when the moment is about you, your Bobbin, or resting. Moments about the space or the work get just the ribbon.",
   "A ribbon a person holds starts at their hand and belongs to what they are doing.",
   "A ribbon that crosses itself stays opaque. Different strands blend where they meet.",
   "People are still. Ribbon-only pieces move in their own way when they appear, then hold.",
@@ -276,7 +276,7 @@ export const ILLO = {
   welcome: { label: "Welcome", kind: "ribbon", where: "Sign in", view: "0 56 240 83", Art: Welcome },
   "create-workspace": { label: "Create your workspace", kind: "ribbon", where: "Onboarding", view: "64 53 161 179", Art: CreateWorkspace },
   join: { label: "Join from an invite", kind: "person", where: "Join a workspace", view: "0 30 232 194", Art: Join },
-  "meet-duet": { label: "Meet your Duet", kind: "person", where: "Every new Duet chat, Decided for you", view: "8 11 199 216", Art: MeetDuet },
+  "meet-duet": { label: "Meet your Bobbin", kind: "person", where: "Every new Bobbin chat, Decided for you", view: "8 11 199 216", Art: MeetDuet },
   "nothing-today": { label: "Nothing for today", kind: "person", where: "Today, new workspace", view: "5 15 230 206", Art: NothingToday },
   "no-chats": { label: "No chats yet", kind: "person", where: "Chats, a chat with no messages", view: "0 69 240 144", Art: NoChats },
   "caught-up": { label: "All caught up", kind: "person", where: "Today and the overlay, all done", view: "2 80 177 128", Art: CaughtUp },

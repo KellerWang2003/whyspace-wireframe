@@ -43,7 +43,7 @@ export function DemoApp3({ s, dispatch }: { s: State; dispatch: (a: Action) => v
           <Lane title="Handled"><HandledList lines={handled(s)} /></Lane>
         </Page>
       ) : (
-        <Page title="Duet" aside={<DuetAside s={s} dispatch={dispatch} />}>
+        <Page title="Bobbin" aside={<DuetAside s={s} dispatch={dispatch} />}>
           <div className="flex min-h-[60svh] flex-col rounded-xl border bg-card">
             <Conversation s={s} dispatch={dispatch} />
           </div>
@@ -52,18 +52,18 @@ export function DemoApp3({ s, dispatch }: { s: State; dispatch: (a: Action) => v
 
       {s.page === "today" && (
         s.panelOpen ? (
-          <section aria-label="Duet" className="fixed right-5 bottom-5 z-30 flex h-[540px] w-[380px] flex-col overflow-hidden rounded-2xl border bg-background shadow-xl animate-in duration-200 fade-in-0">
+          <section aria-label="Bobbin" className="fixed right-5 bottom-5 z-30 flex h-[540px] w-[380px] flex-col overflow-hidden rounded-2xl border bg-background shadow-xl animate-in duration-200 fade-in-0">
             <header className="flex h-12 shrink-0 items-center gap-2 border-b pr-2 pl-4">
               <Blend className="size-4" />
-              <span className="flex-1 text-sm font-medium">Duet</span>
-              <Button size="icon-sm" variant="ghost" className="size-7" aria-label="Open the Duet page" onClick={() => dispatch({ type: "page", to: "duet" })}><Maximize2 className="size-3.5" /></Button>
+              <span className="flex-1 text-sm font-medium">Bobbin</span>
+              <Button size="icon-sm" variant="ghost" className="size-7" aria-label="Open the Bobbin page" onClick={() => dispatch({ type: "page", to: "duet" })}><Maximize2 className="size-3.5" /></Button>
               <Button size="icon-sm" variant="ghost" className="size-7" aria-label="Close" onClick={() => dispatch({ type: "panel", open: false })}><X className="size-3.5" /></Button>
             </header>
             <Conversation s={s} dispatch={dispatch} compact />
           </section>
         ) : (
           <button type="button" onClick={() => dispatch({ type: "panel", open: true })} className="fixed right-5 bottom-5 z-30 flex h-10 items-center gap-2 rounded-full border bg-background px-4 text-sm shadow-lg hover:bg-muted">
-            <Blend className="size-4" />Ask your Duet
+            <Blend className="size-4" />Ask your Bobbin
           </button>
         )
       )}
@@ -74,7 +74,7 @@ export function DemoApp3({ s, dispatch }: { s: State; dispatch: (a: Action) => v
         <DialogContent className="sm:max-w-md" onOpenAutoFocus={(e) => e.preventDefault()}>
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2"><PersonAvatar id={CHRISTINE.who} className="size-6" />Christine asked {CHRISTINE.asked}</DialogTitle>
-            <DialogDescription>No decision of yours covers it. Your Duet passes on what you say and keeps it as your decision.</DialogDescription>
+            <DialogDescription>No decision of yours covers it. Your Bobbin passes on what you say and keeps it as your decision.</DialogDescription>
           </DialogHeader>
           <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); const v = String(new FormData(e.currentTarget).get("v") ?? "").trim(); if (v) dispatch({ type: "tellChristine", text: v }) }}>
             <Input name="v" placeholder="Tell Christine…" aria-label="Tell Christine" />
@@ -93,7 +93,7 @@ function AskedRows({ s, dispatch, compact }: { s: State; dispatch: (a: Action) =
   return (
     <>
       {s.christine === null && (
-        <NeedsRow face={<PersonAvatar id={CHRISTINE.who} className={compact ? "size-6" : "size-8"} />} lead="Asked your Duet" title={`Christine asked ${CHRISTINE.asked}`}
+        <NeedsRow face={<PersonAvatar id={CHRISTINE.who} className={compact ? "size-6" : "size-8"} />} lead="Asked your Bobbin" title={`Christine asked ${CHRISTINE.asked}`}
           sub={<><span className="truncate">No decision of yours covers it</span>{!compact && <Where thread="Marketing" />}</>} onOpen={() => dispatch({ type: "answer", open: true })}
           actions={<Button size="sm" variant="outline" onClick={() => dispatch({ type: "answer", open: true })}>Answer</Button>} />
       )}
@@ -109,18 +109,18 @@ function AskedRows({ s, dispatch, compact }: { s: State; dispatch: (a: Action) =
 function handled(s: State): HandledLine[] {
   const now: HandledLine[] = []
   if (s.kelly !== null) {
-    now.push({ id: "k2", text: "Your Duet told Kelly the video uses the dot’s purr", when: "Just now", who: "MC", agent: true })
+    now.push({ id: "k2", text: "Your Bobbin told Kelly the video uses the dot’s purr", when: "Just now", who: "MC", agent: true })
     now.push({ id: "k1", text: `You confirmed “${KELLY.guess}”`, when: "Just now", who: "MC" })
   }
   if (s.christine !== null) {
-    now.push({ id: "c2", text: `Your Duet told Christine: “${s.christine}”`, when: "Just now", who: "MC", agent: true })
+    now.push({ id: "c2", text: `Your Bobbin told Christine: “${s.christine}”`, when: "Just now", who: "MC", agent: true })
     now.push({ id: "c1", text: `You decided “${CHRISTINE.decision}”`, when: "Just now", who: "MC" })
   }
   return [
     ...now,
-    { id: "y1", text: "Your Duet told Christine the video is blue, following Trevor’s decision", when: "Yesterday 14:20", who: "MC", agent: true },
+    { id: "y1", text: "Your Bobbin told Christine the video is blue, following Trevor’s decision", when: "Yesterday 14:20", who: "MC", agent: true },
     { id: "y2", text: "You finished “Make the promo video”", when: "Yesterday 11:05", who: "MC" },
-    { id: "y3", text: "Your Duet told Trevor the promo video is 15 seconds", when: "Tuesday 9:40", who: "MC", agent: true },
+    { id: "y3", text: "Your Bobbin told Trevor the promo video is 15 seconds", when: "Tuesday 9:40", who: "MC", agent: true },
     { id: "y4", text: "You took Trevor’s decision: change the brand color from red to blue", when: "Tuesday 9:22", who: "MC" },
   ]
 }
@@ -207,7 +207,7 @@ function AppComposer({ disabled, onSend }: { disabled: boolean; onSend: (t: stri
   const send = () => { const t = text.trim(); if (!t || disabled) return; onSend(t); setText("") }
   return (
     <form className="flex shrink-0 items-end gap-2 border-t p-3" onSubmit={(e) => { e.preventDefault(); send() }}>
-      <textarea value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send() } }} placeholder="Ask your Duet…" aria-label="Ask your Duet" rows={1} className="max-h-32 min-h-9 flex-1 resize-none rounded-md border bg-background px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring" />
+      <textarea value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send() } }} placeholder="Ask your Bobbin…" aria-label="Ask your Bobbin" rows={1} className="max-h-32 min-h-9 flex-1 resize-none rounded-md border bg-background px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring" />
       <Button type="submit" size="icon" disabled={disabled || !text.trim()} aria-label="Send"><ArrowUp /></Button>
     </form>
   )

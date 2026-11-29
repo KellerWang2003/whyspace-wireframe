@@ -1127,7 +1127,7 @@ export const AI_TOOLS = [
 
 export const PLANS: { name: Plan; price: string; blurb: string; features: string[] }[] = [
   { name: "Free", price: "$0", blurb: "For trying it with a small team", features: ["Up to 5 people", "5 projects", "Decision log and inbox", "Connect 2 AI tools each"] },
-  { name: "Pro", price: "$12", blurb: "Per person, per month", features: ["Unlimited projects", "Team view", "Misalignment alerts", "Your Duet answers in Slack"] },
+  { name: "Pro", price: "$12", blurb: "Per person, per month", features: ["Unlimited projects", "Team view", "Misalignment alerts", "Your Bobbin answers in Slack"] },
   { name: "Business", price: "$24", blurb: "Per person, per month", features: ["Everything in Pro", "SSO and audit log", "Admin roles", "Priority support"] },
 ]
 

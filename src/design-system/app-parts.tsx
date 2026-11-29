@@ -69,7 +69,7 @@ const RAIL_SPECS: [string, string][] = [
   ["Open tab", "A sheet tab: a paper tile that runs into the page with curved corners, and slides when you switch"],
   ["Hover", "A light gray tile, so it never reads as the open tab"],
   ["Icons", "Lucide at 20px, every stroke at 1.5px; Today is a line-drawn calendar page with the date"],
-  ["Duet", "Your own Duet face"],
+  ["Bobbin", "Your own Bobbin face"],
   ["Projects", "Plain project marks; a dot when something needs you"],
   ["Names", "A tooltip after 500ms; projects show a card with what's new instead"],
 ]
@@ -94,12 +94,12 @@ export function MessagesSection() {
   const blue = decisionById("nored")
   return (
     <>
-      <Group title="Chats" note="A Duet's answer folds under the question like a thread reply, with the reason one click away">
+      <Group title="Chats" note="A Bobbin's answer folds under the question like a thread reply, with the reason one click away">
         <div className="flex max-w-2xl flex-col">
           {shown.map((m) => <Message key={m.id} m={m} reply={replyOf(m.id)} grouped={false} waiting={false} onQuote={() => {}} onOpen={() => {}} />)}
         </div>
       </Group>
-      <Group title="Your Duet" note="Greeting, then the conversation">
+      <Group title="Your Bobbin" note="Greeting, then the conversation">
         <div className="flex max-w-2xl flex-col gap-8">
           <Specimen name="Greeting"><Greeting /></Specimen>
           <div className="flex w-full flex-col gap-5">

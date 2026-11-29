@@ -41,7 +41,7 @@ import { Illo } from "@/components/brand/illo/pieces"
 
 const shortName = (project: string) => projectName(project).replace(/\s*\(.*\)$/, "")
 const linkName = (l: Link) => `${shortName(l.project)} · ${threadOf(l.project, l.part).name}`
-const nameOf = (m: ChatMsg) => (m.duet ? (m.who === ME.id ? "Your Duet" : `${first(m.who)}’s Duet`) : PEOPLE[m.who]?.name ?? m.who)
+const nameOf = (m: ChatMsg) => (m.duet ? (m.who === ME.id ? "Your Bobbin" : `${first(m.who)}’s Bobbin`) : PEOPLE[m.who]?.name ?? m.who)
 const others = (chat: Chat) => chat.members.filter((p) => p !== ME.id)
 
 // The list, in the panel beside the rail: DMs and groups, latest first.
@@ -166,7 +166,7 @@ function ChatView({ chat, item }: { chat: Chat; item?: string }) {
   const side = sideOf(item)
   const open = (to?: string) => navigate(`/chats/${chat.id}${to ? `/${to}` : ""}`)
   const typing = [
-    ...(s.typing[chat.id] ? [`${first(s.typing[chat.id]!)}’s Duet is typing…`] : []),
+    ...(s.typing[chat.id] ? [`${first(s.typing[chat.id]!)}’s Bobbin is typing…`] : []),
     ...msgs.filter((m) => m.topic && duet.together[m.topic]?.typing).map((m) => `${first(topicOf(m.topic!)?.other ?? "")} is typing…`),
   ]
   const scrollRef = useRef<HTMLDivElement>(null)
@@ -212,7 +212,7 @@ function ChatView({ chat, item }: { chat: Chat; item?: string }) {
 function ChatHeader({ chat, open, onToggle }: { chat: Chat; open: boolean; onToggle: () => void }) {
   const other = chat.kind === "dm" ? others(chat)[0] : undefined
   const sub = other
-    ? isAway(other) ? `Away · ${first(other)}’s Duet answers` : "Online"
+    ? isAway(other) ? `Away · ${first(other)}’s Bobbin answers` : "Online"
     : `${others(chat).map(first).join(", ")} and you`
   const who = (
     <button type="button" className="-ml-1.5 flex min-w-0 items-center gap-3 rounded-lg py-1 pr-2 pl-1.5 text-left">
@@ -440,7 +440,7 @@ function Offer({ text, children }: { text: string; children: ReactNode }) {
     <div className="mt-2 flex gap-3 rounded-lg bg-muted/40 px-2 py-2">
       <PersonAvatar id={ME.id} agent className="size-8" />
       <div className="flex min-w-0 flex-1 flex-col items-start gap-2">
-        <div className="flex items-baseline gap-2"><span className="text-sm font-medium">Your Duet</span><span className="text-xs text-muted-foreground">Only you can see this</span></div>
+        <div className="flex items-baseline gap-2"><span className="text-sm font-medium">Your Bobbin</span><span className="text-xs text-muted-foreground">Only you can see this</span></div>
         <p className="text-sm">{text}</p>
         {children}
       </div>
@@ -619,7 +619,7 @@ function Profile({ id, onBack }: { id: string; onBack?: () => void }) {
         {id !== ME.id && (
           <li className="flex items-center gap-2.5">
             <span className="flex size-4 items-center justify-center"><span className={cn("size-2 rounded-full", away ? "border border-muted-foreground" : "bg-foreground")} style={!away && hifi ? { background: PIGMENT.leaf } : undefined} /></span>
-            {away ? `Away · ${first(id)}’s Duet answers` : "Online"}
+            {away ? `Away · ${first(id)}’s Bobbin answers` : "Online"}
           </li>
         )}
         <li className="flex items-center gap-2.5"><Clock className="size-4 text-muted-foreground" />{localTime(id)} local time</li>

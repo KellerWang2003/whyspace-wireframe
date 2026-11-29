@@ -31,7 +31,7 @@ function Rail({ style, page, go }: { style: StyleId; page: Page; go: (page: Page
     <nav aria-label="Rail" className="hf-rail relative z-10 flex w-14 shrink-0 flex-col items-center gap-1 py-3">
       <RailButton label="Search"><Search /></RailButton>
       <RailButton label="Today" active={page === "today"} badge={TODAY.badge} onClick={() => go("today")}><Sun /></RailButton>
-      <RailButton label="Duet"><Blend /></RailButton>
+      <RailButton label="Bobbin"><Blend /></RailButton>
       <RailButton label="Projects"><LayoutGrid /></RailButton>
       <span aria-hidden className="hf-rail-rule my-1.5 h-px w-6" />
       {RAIL_PROJECTS.map((p) => {

@@ -37,7 +37,7 @@ export const SECTIONS: { id: SectionId; label: string; group: "Foundations" | "C
   { id: "rows", label: "Rows", group: "Components", state: "hifi" },
   { id: "card", label: "Decision card", group: "Components", state: "hifi" },
   { id: "needs", label: "Needs you", group: "Components", state: "hifi" },
-  { id: "messages", label: "Duet and chat messages", group: "Components", state: "hifi" },
+  { id: "messages", label: "Bobbin and chat messages", group: "Components", state: "hifi" },
   { id: "table", label: "Table", group: "Components", state: "hifi" },
   { id: "empty", label: "Empty states", group: "Components", state: "wire" },
 ]

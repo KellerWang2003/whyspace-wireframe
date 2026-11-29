@@ -149,7 +149,7 @@ export function useHandledLines(): Line[] {
     if (i && state.response) lines.push({ id: `r-${id}`, day: "today", when: "Just now", who: ME.id, text: `You ${state.response} ${lower(i.summary)}`, item: i })
   }
   for (const h of handled) {
-    lines.push({ id: `u-${h.id}`, day: h.day, when: h.when, who: ME.id, agent: !h.byYou, decision: h.decision, text: `${h.byYou ? "You" : "Your Duet"} ${h.text}`, sure: h.sure })
+    lines.push({ id: `u-${h.id}`, day: h.day, when: h.when, who: ME.id, agent: !h.byYou, decision: h.decision, text: `${h.byYou ? "You" : "Your Bobbin"} ${h.text}`, sure: h.sure })
   }
   const rank: Record<Day, number> = { today: 0, yesterday: 1, earlier: 2 }
   return lines.sort((a, b) => rank[a.day] - rank[b.day])

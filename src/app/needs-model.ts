@@ -76,7 +76,7 @@ const names = (ids: string[]) => {
   return all.length > 1 ? `${all.slice(0, -1).join(", ")} and ${all[all.length - 1]}` : all[0] ?? ""
 }
 
-const DUET: Pick<Source, "face" | "agent" | "who"> = { face: ME.id, agent: true, who: "Your Duet" }
+const DUET: Pick<Source, "face" | "agent" | "who"> = { face: ME.id, agent: true, who: "Your Bobbin" }
 
 // A clash, in the same words wherever it shows (Today's card, the desktop overlay): the sentence, and the
 // four answers Keller set on Nov 13: use theirs, use mine, add a task, ask them why.
@@ -234,7 +234,7 @@ export function useNeedsItems(rows: Row[]): NeedsItem[] {
       const who = first(l.who)
       return [{
         id: r.id, row: r, face: l.who,
-        source: { face: l.who, who, what: l.where ? `asked your Duet in ${l.where.replace(/\s*·\s*DM$/, "")}` : "asked your Duet" },
+        source: { face: l.who, who, what: l.where ? `asked your Bobbin in ${l.where.replace(/\s*·\s*DM$/, "")}` : "asked your Bobbin" },
         title: l.message ?? sentence(l.text),
         sides: [
           { label: "Your decisions", text: "None covers this yet.", note: "You can save your answer as one." },

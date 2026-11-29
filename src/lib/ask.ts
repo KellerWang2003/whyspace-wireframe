@@ -6,7 +6,7 @@ import { DESIGN } from "@/lib/design"
 // type is passed on to them.
 const EVENT = "ask-whyspace"
 
-export const ASK_LABEL = DESIGN === "b" ? "Ask your Duet" : "Ask Whyspace"
+export const ASK_LABEL = DESIGN === "b" ? "Ask your Bobbin" : "Ask Whyspace"
 
 export function askWhyspace(question: string, askId?: string, fresh?: boolean) {
   window.dispatchEvent(new CustomEvent(EVENT, { detail: { question, askId, fresh } }))

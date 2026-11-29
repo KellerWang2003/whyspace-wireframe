@@ -119,13 +119,13 @@ export function SlackWin({ scene, items }: { scene: Scene; items: Caught[] }) {
           <SlackItem><Hash className="size-3.5" />app</SlackItem>
           <SlackItem><Hash className="size-3.5" />general</SlackItem>
           <div className="mt-3 px-2 text-[11px] text-purple-200/70 uppercase">Direct messages</div>
-          <SlackItem active={view === "dm"} onClick={() => setView("dm")}><span className="size-2 rounded-full bg-emerald-400" />Keller · Duet</SlackItem>
+          <SlackItem active={view === "dm"} onClick={() => setView("dm")}><span className="size-2 rounded-full bg-emerald-400" />Keller · Bobbin</SlackItem>
           <SlackItem><span className="size-2 rounded-full bg-emerald-400" />Trevor</SlackItem>
           <SlackItem><span className="size-2 rounded-full border border-purple-200/60" />Kelly</SlackItem>
         </nav>
         <div className="flex min-w-0 flex-1 flex-col">
           <div className="flex h-10 shrink-0 items-center gap-2 border-b border-black/10 px-4 text-[13px] font-semibold">
-            {view === "dm" ? <>Keller · Duet <span className="font-normal text-neutral-500">answers from Keller’s decisions</span></> : <><Hash className="size-4" />marketing</>}
+            {view === "dm" ? <>Keller · Bobbin <span className="font-normal text-neutral-500">answers from Keller’s decisions</span></> : <><Hash className="size-4" />marketing</>}
             <Star className="ml-auto size-3.5 text-neutral-400" />
           </div>
           <Bottom className="min-h-0 flex-1 overflow-y-auto px-5 py-4">
@@ -133,7 +133,7 @@ export function SlackWin({ scene, items }: { scene: Scene; items: Caught[] }) {
               {(view === "dm" ? DM : CHANNEL).map((m, i) => <Msg key={i} m={m} items={items} work={scene.work} />)}
             </div>
           </Bottom>
-          <div className="m-4 mt-0 h-10 shrink-0 rounded-md border border-neutral-300 px-3 text-[12px] leading-10 text-neutral-400">Message {view === "dm" ? "Keller · Duet" : "#marketing"}</div>
+          <div className="m-4 mt-0 h-10 shrink-0 rounded-md border border-neutral-300 px-3 text-[12px] leading-10 text-neutral-400">Message {view === "dm" ? "Keller · Bobbin" : "#marketing"}</div>
         </div>
         {view === "dm" && (
           <aside className="hidden w-[380px] shrink-0 flex-col border-l border-black/10 xl:flex">
@@ -174,7 +174,7 @@ function Msg({ m, items, work }: { m: SlackMsg; items: Caught[]; work: string })
         <PersonAvatar id={m.who} agent={m.duet} className="size-8 rounded-md" />
         <div className="min-w-0 flex-1 text-[13px] leading-5">
           <div className="flex items-baseline gap-2">
-            <span className="font-semibold">{name}{m.duet && " · Duet"}</span>
+            <span className="font-semibold">{name}{m.duet && " · Bobbin"}</span>
             {m.duet && <span className="rounded bg-neutral-200 px-1 text-[10px] text-neutral-600">APP</span>}
             <span className="text-[11px] text-neutral-400">{m.time}</span>
           </div>

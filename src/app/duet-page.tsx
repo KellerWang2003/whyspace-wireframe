@@ -31,7 +31,7 @@ export function DuetPage() {
   })
   useEffect(() => { if (view === "waiting") navigate("/today") }, [view])
   return (
-    <AppShell crumbs={[{ label: "Duet" }]}>
+    <AppShell crumbs={[{ label: "Bobbin" }]}>
       {view === "decided" ? <DuetDecided /> : <DuetChat convo={convo} />}
     </AppShell>
   )
@@ -90,7 +90,7 @@ export function DuetPanel({ route }: { route: string[] }) {
     <div className="p-2">
       {/* Your Duet's face sits on the rail's Duet tab, so the title here is just the word. */}
       <div className={cn("mb-3 flex h-9 items-center gap-1 pr-1", hifi ? "pl-3" : "pl-2")}>
-        <span className="min-w-0 flex-1 truncate text-sm font-medium">Duet</span>
+        <span className="min-w-0 flex-1 truncate text-sm font-medium">Bobbin</span>
         <button onClick={() => { newChat(); navigate("/duet") }} aria-label="New chat" className="flex size-6 items-center justify-center rounded-md hover:bg-sidebar-accent"><Plus className="size-4" /></button>
         <DuetMenu />
       </div>
@@ -139,7 +139,7 @@ function DuetMenu() {
     <>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <button aria-label="Duet options" className="flex size-6 items-center justify-center rounded-md hover:bg-sidebar-accent"><MoreHorizontal className="size-4" /></button>
+          <button aria-label="Bobbin options" className="flex size-6 items-center justify-center rounded-md hover:bg-sidebar-accent"><MoreHorizontal className="size-4" /></button>
         </DropdownMenuTrigger>
         <DropdownMenuContent side="right" align="start" className="w-48">
           <DropdownMenuItem onSelect={() => setFaceOpen(true)}><Smile />Change face</DropdownMenuItem>
@@ -147,7 +147,7 @@ function DuetMenu() {
       </DropdownMenu>
       <Dialog open={faceOpen} onOpenChange={setFaceOpen}>
         <DialogContent className="sm:max-w-md">
-          <DialogHeader><DialogTitle>Your Duet</DialogTitle></DialogHeader>
+          <DialogHeader><DialogTitle>Your Bobbin</DialogTitle></DialogHeader>
           <DuetFaceMaker className="pt-2" />
         </DialogContent>
       </Dialog>

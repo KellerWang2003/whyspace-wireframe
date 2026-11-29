@@ -71,7 +71,7 @@ const BIG_DOT: Caught = { id: "a4", title: "Make the dot bigger on the match scr
 export const SCENES: Scene[] = [
   { id: 1, day: "Mon", time: "10:08", viewer: "MC", app: "claude", title: "Keller plans the promo video with Claude", where: M, work: "Promo video plan", mine: MONDAY },
   { id: 2, day: "Mon", time: "10:30", viewer: "MC", app: "docs", title: "Keller shares the plan: the check", where: M, work: "Promo video plan", mine: MONDAY, share: true },
-  { id: 3, day: "Mon", time: "14:00", viewer: "CH", app: "slack", title: "Christine reads the card and asks Keller’s Duet", where: M, work: "Promo video plan", mine: [], others: ROUND1 },
+  { id: 3, day: "Mon", time: "14:00", viewer: "CH", app: "slack", title: "Christine reads the card and asks Keller’s Bobbin", where: M, work: "Promo video plan", mine: [], others: ROUND1 },
   { id: 4, day: "Tue", time: "9:15", viewer: "MC", app: "docs", title: "Keller shares it again: only what changed", where: M, work: "Promo video plan", mine: [...ROUND1, CAPTIONS], share: true },
   { id: 5, day: "Tue", time: "11:00", viewer: "KL", app: "claude", title: "Kelly’s Claude reads the plan before the cut", where: M, work: "Promo video plan", mine: [POUNCE, EXPORT], others: ROUND2 },
   { id: 6, day: "Wed", time: "15:00", viewer: "KL", app: "figma", title: "Kelly marks the match screen ready for dev", where: A, work: "App design", mine: [APP_PURR, SWIPE, TWO_SECONDS, BIG_DOT], share: true },

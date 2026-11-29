@@ -38,7 +38,7 @@ export function DemoApp({ s, dispatch }: { s: State; dispatch: (a: Action) => vo
         actions={<Button size="sm" variant="outline" onClick={() => dispatch({ type: "review", open: true })}>Review</Button>} />,
     ] : []),
     ...(s.toldTrevor.by === "none" ? [
-      <NeedsRow key="asked" face={<PersonAvatar id="TR" className="size-8" />} lead="Asked your Duet" title="Trevor asked how long the promo video will be"
+      <NeedsRow key="asked" face={<PersonAvatar id="TR" className="size-8" />} lead="Asked your Bobbin" title="Trevor asked how long the promo video will be"
         sub={<>Nothing of yours covers it yet<Where /></>} onOpen={() => dispatch({ type: "trevor", open: true })}
         actions={<Button size="sm" variant="outline" onClick={() => dispatch({ type: "trevor", open: true })}>Answer</Button>} />,
     ] : []),
@@ -107,7 +107,7 @@ export function DemoApp({ s, dispatch }: { s: State; dispatch: (a: Action) => vo
         <DialogContent className="sm:max-w-md" onOpenAutoFocus={(e) => e.preventDefault()}>
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2"><PersonAvatar id="TR" className="size-6" />Trevor asked how long the promo video will be</DialogTitle>
-            <DialogDescription>Nothing of yours covers it yet. Decide the length and your Duet answers him, or tell him now.</DialogDescription>
+            <DialogDescription>Nothing of yours covers it yet. Decide the length and your Bobbin answers him, or tell him now.</DialogDescription>
           </DialogHeader>
           <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); const v = String(new FormData(e.currentTarget).get("v") ?? "").trim(); if (v) dispatch({ type: "tellTrevor", text: v }) }}>
             <Input name="v" placeholder="Tell Trevor…" aria-label="Tell Trevor" />
@@ -122,7 +122,7 @@ export function DemoApp({ s, dispatch }: { s: State; dispatch: (a: Action) => vo
 type HandledLine = { id: string; text: string; when: string; agent?: boolean }
 function handled(s: State): HandledLine[] {
   const now: HandledLine[] = []
-  if (s.toldTrevor.by === "duet") now.push({ id: "duet-tr", text: "Your Duet told Trevor the promo video is 15 seconds", when: "Just now", agent: true })
+  if (s.toldTrevor.by === "duet") now.push({ id: "duet-tr", text: "Your Bobbin told Trevor the promo video is 15 seconds", when: "Just now", agent: true })
   if (s.toldTrevor.by === "you") now.push({ id: "you-tr", text: `You told Trevor: ${s.toldTrevor.text}`, when: "Just now" })
   if (s.taskDone) now.push({ id: "task", text: `You finished “${TASK.title}”`, when: "Just now" })
   if (s.clash === "taken") now.push({ id: "took", text: `You took Trevor’s decision: ${TREVOR.title.charAt(0).toLowerCase()}${TREVOR.title.slice(1)}`, when: "Just now" })
@@ -130,7 +130,7 @@ function handled(s: State): HandledLine[] {
   return [
     ...now,
     { id: "y1", text: "You finished “Launch poster, first draft”", when: "Yesterday 17:10" },
-    { id: "y2", text: "Your Duet told Christine the launch date stays Nov 14", when: "Yesterday 15:40", agent: true },
+    { id: "y2", text: "Your Bobbin told Christine the launch date stays Nov 14", when: "Yesterday 15:40", agent: true },
   ]
 }
 
@@ -139,7 +139,7 @@ function Rail({ badge }: { badge: number }) {
     <nav aria-label="Rail" className="flex w-12 shrink-0 flex-col items-center gap-1 border-r border-sidebar-border bg-sidebar py-2 text-sidebar-foreground">
       <RailButton label="Search"><Search className="size-4" /></RailButton>
       <RailButton label="Today" active badge={badge}><Sun className="size-4" /></RailButton>
-      <RailButton label="Duet"><Blend className="size-4" /></RailButton>
+      <RailButton label="Bobbin"><Blend className="size-4" /></RailButton>
       <RailButton label="Projects"><LayoutGrid className="size-4" /></RailButton>
       <div className="my-1 h-px w-6 shrink-0 bg-sidebar-border" />
       <RailButton label="Whiskr"><ProjectMark project="whiskr" className="size-6" /></RailButton>

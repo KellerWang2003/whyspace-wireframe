@@ -78,7 +78,7 @@ const TOOLS: { name: string; mode: Mode }[] = [
   { name: "Read a thread", mode: "always" },
   { name: "Log a decision", mode: "ask" },
   { name: "Add a knot", mode: "ask" },
-  { name: "Ask a teammate's Duet", mode: "ask" },
+  { name: "Ask a teammate's Bobbin", mode: "ask" },
 ]
 type Mode = "always" | "ask" | "off"
 const MODE: Record<Mode, string> = { always: "Always allow", ask: "Ask first", off: "Off" }
@@ -151,7 +151,7 @@ function Authorize({ id, onAllow, onCancel }: { id: ProviderId; onAllow: () => v
           {[
             [Eye, "Read your projects, threads and decisions"],
             [PenLine, "Log decisions and knots as you work"],
-            [Blend, "Ask your teammates' Duets"],
+            [Blend, "Ask your teammates' Bobbins"],
           ].map(([Icon, text]) => {
             const I = Icon as typeof Eye
             return <li key={text as string} className="type-body flex items-center gap-3"><I className="size-4 shrink-0 text-muted-foreground" />{text as string}</li>

@@ -21,7 +21,7 @@ import { isAway, type ChatMsg } from "./chats-model"
 // spoke from and that decision's why, how sure it was, and why it answered at all. The strand then runs
 // down the whole reply.
 
-const duetName = (owner: string, lower = false) => (owner === ME.id ? (lower ? "your Duet" : "Your Duet") : `${first(owner)}’s Duet`)
+const duetName = (owner: string, lower = false) => (owner === ME.id ? (lower ? "your Bobbin" : "Your Bobbin") : `${first(owner)}’s Bobbin`)
 const whose = (owner: string) => (owner === ME.id ? "Your" : `${first(owner)}’s`)
 const SURE_WHY: Record<Sure, string> = { sure: "decision says this outright.", fairly: "decision covers a similar case.", unsure: "decision covers something close, not this exactly." }
 const firstSentence = (t: string) => t.match(/^.*?[.!?](\s|$)/)?.[0].trim() ?? t

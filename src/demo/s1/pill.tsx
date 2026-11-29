@@ -104,7 +104,7 @@ export function Alert({ s, dispatch }: { s: State; dispatch: (a: Action) => void
         <div className="flex items-start gap-2 pt-1 animate-in duration-200 fade-in-0">
           <PersonAvatar id={TREVOR.who} agent className="mt-0.5 size-6" />
           <div className="min-w-0 flex-1">
-            <p className="text-[11px] text-muted-foreground">Trevor · Duet</p>
+            <p className="text-[11px] text-muted-foreground">Trevor · Bobbin</p>
             {s.asked === "duet-wait" ? (
               <p className="text-xs text-muted-foreground" aria-label="Answering">···</p>
             ) : (

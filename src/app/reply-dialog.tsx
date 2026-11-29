@@ -51,12 +51,12 @@ function Conversation({ ask, sent, level }: { ask: DuetLine; sent?: string; leve
   const guess = decisionById(ask.decision)
   const offer = guess && !confirmed[guess.id] ? guess : undefined
   const held = offer
-    ? "Your Duet held this. Your guess answers it once you confirm it."
+    ? "Your Bobbin held this. Your guess answers it once you confirm it."
     : level === "off"
-      ? `Your Duet is off, so ${name}’s question came straight to you.`
+      ? `Your Bobbin is off, so ${name}’s question came straight to you.`
       : level === "draft"
-        ? "Your Duet had nothing to draft from. No decision of yours covers this yet."
-        : "Your Duet held this. No decision of yours covers it yet."
+        ? "Your Bobbin had nothing to draft from. No decision of yours covers this yet."
+        : "Your Bobbin held this. No decision of yours covers it yet."
   const savedDecision = decisionById(saved[ask.id])
   // An answer made by confirming your guess is already a decision; a typed one can become one.
   const canSave = !!sent && !savedDecision && sent !== guess?.title

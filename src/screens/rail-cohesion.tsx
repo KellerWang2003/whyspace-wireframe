@@ -218,7 +218,7 @@ function TintDuet({ owner, look }: { owner: string; look: Look }) {
   const uid = useId().replace(/:/g, "")
   const { bg, ink } = tint(PIGMENT_HEX[f.pigment], look)
   return (
-    <span role="img" aria-label="Your Duet" className="relative flex" style={{ width: TILE, height: TILE }}>
+    <span role="img" aria-label="Your Bobbin" className="relative flex" style={{ width: TILE, height: TILE }}>
       <svg viewBox="0 0 64 64" className="size-full overflow-visible" aria-hidden>
         <defs><Paint id={`t${uid}`} level="soft" seed={f.seed} /></defs>
         <g fill={bg} transform={f.shape === "pebble" ? "translate(-2 -2)" : undefined}>
@@ -237,7 +237,7 @@ function WashDuet({ owner }: { owner: string }) {
   const uid = useId().replace(/:/g, "")
   const ink = PIGMENT_HEX[f.pigment]
   return (
-    <span role="img" aria-label="Your Duet" className="relative flex" style={{ width: TILE, height: TILE }}>
+    <span role="img" aria-label="Your Bobbin" className="relative flex" style={{ width: TILE, height: TILE }}>
       <svg viewBox="0 0 64 64" className="size-full overflow-visible" aria-hidden>
         <defs><Paint id={`d${uid}`} level="soft" seed={f.seed} /></defs>
         <g fill={ink} transform={f.shape === "pebble" ? "translate(-2 -2)" : undefined}>

@@ -33,7 +33,7 @@ export const TODAY = {
   date: "Sunday, October 25",
   badge: 1,
   needs: [
-    { id: "du8", who: "MC", lead: "Asked your Duet", title: "Keller asked whether the launch date moves", sub: "Nothing of yours covers it yet", project: "Whiskr", action: "Answer" },
+    { id: "du8", who: "MC", lead: "Asked your Bobbin", title: "Keller asked whether the launch date moves", sub: "Nothing of yours covers it yet", project: "Whiskr", action: "Answer" },
   ],
   projects: [
     { id: "whiskr", name: "Whiskr (Demo project)", summary: "The brand color is now blue, but the posters are still red.", unread: 1 },

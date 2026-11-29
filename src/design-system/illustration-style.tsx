@@ -115,7 +115,7 @@ export function IllustrationStyle() {
         <div className="flex flex-wrap items-end gap-10">
           <Specimen name="Float"><SetArt id="no-projects" force className="h-28" /></Specimen>
           <Specimen name="Tile"><SetArt id="went-wrong" force className="h-28 rounded-xl" /></Specimen>
-          <Specimen name="Inline"><span className="flex items-center gap-2 text-sm"><ThinkingLoop className="h-6 w-11" /><span className="font-medium">Your Duet</span></span></Specimen>
+          <Specimen name="Inline"><span className="flex items-center gap-2 text-sm"><ThinkingLoop className="h-6 w-11" /><span className="font-medium">Your Bobbin</span></span></Specimen>
           <Rules items={RULES.frame} />
         </div>
       </Group>

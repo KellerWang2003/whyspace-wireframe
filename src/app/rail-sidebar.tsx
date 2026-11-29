@@ -88,7 +88,7 @@ export function RailSidebar({ at }: { at?: string[] } = {}) {
             <RailButton label="Search" hint="⌘K" onClick={() => setSearchOpen(true)}><Search className="size-4" /></RailButton>
             <RailButton label="Today" active={route[0] === "today" || route.length === 0} badge={needs} onClick={() => navigate("/today")}><DateGlyph day={new Date(dateOfDay(todayDay())).getDate()} /></RailButton>
             {/* High-fi: your own Duet face stands in for the Duet icon. */}
-            <RailButton label="Duet" active={duet} outline={duetShape} card={<DuetCard />} onClick={() => navigate("/duet")}>{hifi ? <DuetAvatar owner={ME.id} className="size-[30px]" /> : <Blend className="size-4" />}</RailButton>
+            <RailButton label="Bobbin" active={duet} outline={duetShape} card={<DuetCard />} onClick={() => navigate("/duet")}>{hifi ? <DuetAvatar owner={ME.id} className="size-[30px]" /> : <Blend className="size-4" />}</RailButton>
             <RailButton label="All projects" active={route[0] === "projects"} onClick={() => navigate("/projects")}><LayoutGrid className="size-4" /></RailButton>
             <div className="mx-1.5 my-1 h-px shrink-0 bg-sidebar-border" />
             <div data-rail-projects className="-mx-(--rail-pad) flex min-h-0 flex-col gap-(--rail-gap) overflow-y-auto px-(--rail-pad)">

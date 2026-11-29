@@ -114,7 +114,7 @@ export function SlackWindow({ config }: { config: SlackConfig }) {
           <span className="flex min-w-0 items-center gap-1.5 text-[15px] font-bold">{convo.kind === "channel" && <Hash className="size-4" />}<span className="truncate">{convo.name}</span></span>
           {convo.kind === "app" && <Tag>App</Tag>}
           {convo.part && <span className="ml-auto flex shrink-0 items-center gap-1.5 rounded-md border border-black/10 px-2 py-0.5 text-[12px] text-neutral-600"><Y className="size-4 text-[9px]" />{convo.part}</span>}
-          {convo.kind === "app" && <span className="ml-auto shrink-0 text-[12px] text-neutral-500">Your Duet · Pro</span>}
+          {convo.kind === "app" && <span className="ml-auto shrink-0 text-[12px] text-neutral-500">Your Bobbin · Pro</span>}
         </header>
 
         <Bottom key={`feed-${convo.id}`} className="min-h-0 flex-1 overflow-y-auto py-3">
@@ -152,8 +152,8 @@ function Feed({ convo, config, app, local, open, decision }: { convo: SlackConvo
     // In the channel it posts back to, the decision shows in that post, so the note needs no card.
     const postsHere = convo.kind === "channel" && saved?.part === convo.part
     items.push(saved
-      ? <Ephemeral key="saved" text="Saved as your decision. Next time your Duet can answer this.">{!postsHere && <DecisionCard d={saved} app={app} />}</Ephemeral>
-      : <Ephemeral key="offer" text="Save your answer as a decision? Next time your Duet can answer this." quote={line.save ?? answer} action="Save as decision" onAction={() => appApi()?.saveAnswer(line.id, line.save ?? answer)} />)
+      ? <Ephemeral key="saved" text="Saved as your decision. Next time your Bobbin can answer this.">{!postsHere && <DecisionCard d={saved} app={app} />}</Ephemeral>
+      : <Ephemeral key="offer" text="Save your answer as a decision? Next time your Bobbin can answer this." quote={line.save ?? answer} action="Save as decision" onAction={() => appApi()?.saveAnswer(line.id, line.save ?? answer)} />)
   }
 
   // A conversation the Duet started: what you and the other owner said, then saving what you settled.
@@ -201,7 +201,7 @@ function Message({ m, convo, config, app, decision, open, children }: { m: Slack
       <div className="min-w-0 flex-1 leading-[1.45]">
         <p className="flex items-baseline gap-1.5">
           <span className="font-bold">{isApp ? "Whyspace" : person?.name ?? m.who}</span>
-          {m.duet && <span className="rounded border border-neutral-300 px-1 text-[10px] text-neutral-600">Duet</span>}
+          {m.duet && <span className="rounded border border-neutral-300 px-1 text-[10px] text-neutral-600">Bobbin</span>}
           {isApp && <Tag>App</Tag>}
           <span className="text-[12px] text-neutral-500 tabular-nums">{m.when}</span>
         </p>

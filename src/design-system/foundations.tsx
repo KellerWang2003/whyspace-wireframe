@@ -20,7 +20,7 @@ const ROLES: { cls: string; text: string }[] = [
   { cls: "type-display", text: "Welcome back" },
   { cls: "type-title", text: decisionById("nored")?.title ?? "Change the brand color from red to blue" },
   { cls: "type-heading", text: "Start with a thread" },
-  { cls: "type-subhead", text: "Duet settings" },
+  { cls: "type-subhead", text: "Bobbin settings" },
   { cls: "type-section", text: "While you were away" },
   { cls: "type-prose", text: WEEK_SUMMARY.whiskr ?? "The brand color is now blue, but the posters are still red." },
   { cls: "type-body", text: TASKS.find((t) => t.project === projectName("whiskr"))?.title ?? "Plan the 15-second promo video" },
@@ -163,7 +163,7 @@ export function MarksSection() {
       </Group>
       <Group title="Legend"><StatusLegend /></Group>
       {PROMO && <Group title="In a row"><MarksRow decisions={decisionsOf(PROMO, TASKS)} /></Group>}
-      <Group title="How sure" note="What your Duet decided">
+      <Group title="How sure" note="What your Bobbin decided">
         <div className="flex flex-wrap gap-x-8 gap-y-3">
           {SURE_LEVELS.map((s) => <span key={s} className="flex items-center gap-2 type-label"><SureMark sure={s} />{SURE_LABEL[s]}</span>)}
         </div>

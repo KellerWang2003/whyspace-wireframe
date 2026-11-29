@@ -67,7 +67,7 @@ export function Messages({ msgs }: { msgs: Msg[] }) {
   return msgs.map((msg, i) => (
     <div key={i} className={cn("space-y-1.5", msg.who === "me" && "flex justify-end")}>
       {msg.thinking && !msg.text
-        ? <span role="status" className="flex items-center gap-2 text-sm"><ThinkingLoop className="h-6 w-11" /><span className="font-medium">Your Duet</span><span className="text-muted-foreground">Thinking</span></span>
+        ? <span role="status" className="flex items-center gap-2 text-sm"><ThinkingLoop className="h-6 w-11" /><span className="font-medium">Your Bobbin</span><span className="text-muted-foreground">Thinking</span></span>
         : <div className={cn("text-sm whitespace-pre-line", msg.who === "me" && "max-w-[80%] rounded-2xl bg-muted px-3 py-1.5")}>{msg.text}</div>}
       {msg.refs?.map((d) => (
         <button key={d.id} onClick={() => openDecision(d.id)} className="flex w-full items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-xs hover:bg-muted">
@@ -131,7 +131,7 @@ export function Composer({ placeholder, onSend, inputRef, className, controls }:
       <textarea
         ref={inputRef}
         rows={2}
-        aria-label={NAME === "Duet" ? "Ask your Duet" : NAME}
+        aria-label={NAME === "Bobbin" ? "Ask your Bobbin" : NAME}
         value={text}
         onChange={(e) => setText(e.target.value)}
         onKeyDown={(e) => {
@@ -252,7 +252,7 @@ function SidePanel({ convo, mode, setMode, onSend, children }: {
     return (
       <Tooltip>
         <TooltipTrigger asChild>
-          <Button variant="outline" size="icon" aria-label={NAME === "Duet" ? "Open Duet" : NAME} onClick={() => setMode("dock")} className="fixed right-5 bottom-5 z-40 size-10 rounded-xl border-border/70 bg-background text-muted-foreground shadow-sm transition-colors hover:text-foreground">
+          <Button variant="outline" size="icon" aria-label={NAME === "Bobbin" ? "Open Bobbin" : NAME} onClick={() => setMode("dock")} className="fixed right-5 bottom-5 z-40 size-10 rounded-xl border-border/70 bg-background text-muted-foreground shadow-sm transition-colors hover:text-foreground">
             <MessageCircle className="size-4" />
           </Button>
         </TooltipTrigger>
@@ -273,7 +273,7 @@ function SidePanel({ convo, mode, setMode, onSend, children }: {
       <div className="flex h-14 shrink-0 items-center gap-2 px-4">
         <span className="text-sm font-medium">{NAME}</span>
         <div className="ml-auto flex shrink-0 text-muted-foreground">
-          {DESIGN === "b" && <Button variant="ghost" size="icon" className="size-7" title="Open the Duet page" aria-label="Open the Duet page" onClick={() => { setMode("closed"); navigate("/duet") }}><Maximize2 /></Button>}
+          {DESIGN === "b" && <Button variant="ghost" size="icon" className="size-7" title="Open the Bobbin page" aria-label="Open the Bobbin page" onClick={() => { setMode("closed"); navigate("/duet") }}><Maximize2 /></Button>}
           <Button variant="ghost" size="icon" className="size-7" title={mode === "float" ? "Dock to the side" : "Float"} onClick={() => setMode(mode === "float" ? "dock" : "float")}>
             {mode === "float" ? <PanelRight /> : <PictureInPicture2 />}
           </Button>

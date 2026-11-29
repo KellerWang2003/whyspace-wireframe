@@ -37,7 +37,7 @@ function system(decisions: Decision[], confirmed: Record<string, boolean>, scope
   const tasks = TASKS.filter((t) => inProjects(t) && t.status !== "done").map((t) => `- ${t.title} · ${projectName(t.project)} · thread: ${t.part} · owner: ${name(t.owner)} · due ${t.due} · ${TASK_STATUS_LABEL[t.status]}`)
   const artifacts = ARTIFACTS.filter(inProjects).map((a) => `- ${a.name} (${a.kind}) · ${projectName(a.project)} · thread: ${a.part} · owner: ${name(a.owner)} · updated ${a.updated}`)
 
-  return `You are ${me}'s Duet inside Whyspace. Whyspace keeps a team's decisions and the why behind each one, so the why travels with the work. You are ${me}'s own AI: you know their decisions and their team's, and you help them stay aligned. ${me} is ${PEOPLE[ME.id]?.role ?? "on the team"}. Right now you're looking at ${scopeName}.
+  return `You are ${me}'s Bobbin inside Whyspace. Whyspace keeps a team's decisions and the why behind each one, so the why travels with the work. You are ${me}'s own AI: you know their decisions and their team's, and you help them stay aligned. ${me} is ${PEOPLE[ME.id]?.role ?? "on the team"}. Right now you're looking at ${scopeName}.
 
 How you answer:
 - Answer from the decisions below. A Confirmed or From precedent decision is settled. An Inferred decision is a guess that nobody confirmed yet: say it's a guess and not confirmed. An Open decision isn't made yet: say who owns it. Changed and Flagged mean it moved or someone raised a problem.

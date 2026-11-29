@@ -14,7 +14,7 @@ import { Billing, General, Members } from "@/screens/settings"
 const SECTIONS: { group: "account" | "workspace"; id: string; label: string }[] = [
   { group: "account", id: "profile", label: "Profile" },
   { group: "account", id: "connectors", label: "Connectors" },
-  { group: "account", id: "duet", label: "Duet" },
+  { group: "account", id: "duet", label: "Bobbin" },
   { group: "account", id: "notifications", label: "Notifications" },
   { group: "workspace", id: "workspace", label: "General" },
   { group: "workspace", id: "members", label: "Members" },

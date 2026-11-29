@@ -27,7 +27,7 @@ export function CaughtForYou({ project }: { project: Project }) {
     <section aria-labelledby="while-away" className="flex flex-col gap-4 rounded-xl bg-muted p-4">
       <div className="flex min-h-8 items-center gap-2">
         <h2 id="while-away" className="flex items-center gap-2 type-section"><PersonAvatar id={ME.id} agent className="size-6" />While you were away</h2>
-        <Button variant="ghost" size="sm" className="ml-auto text-muted-foreground" onClick={openInDuet}><MessageCircle />Open in Duet</Button>
+        <Button variant="ghost" size="sm" className="ml-auto text-muted-foreground" onClick={openInDuet}><MessageCircle />Open in Bobbin</Button>
       </div>
       {WEEK_SUMMARY[project.id] && <p className="leading-relaxed">{WEEK_SUMMARY[project.id]}</p>}
       <AtAGlance projectId={project.id} />
@@ -58,7 +58,7 @@ function sentenceOf(c: Caught, k: Kind): string {
   const who = names(facesOf(c, k))
   if (k === "clashes") return n === 1 ? `Your “${c.clashes[0].clash?.title}” clashes with ${first(c.clashes[0].other)}’s decision.` : `${n} of your decisions clash with ${who}’s.`
   if (k === "waiting") return `${who} ${facesOf(c, k).length > 1 ? "are" : "is"} waiting on you.`
-  if (k === "answered") return `Your Duet answered ${plural(n, "question")} from ${who}.`
+  if (k === "answered") return `Your Bobbin answered ${plural(n, "question")} from ${who}.`
   return `${who} confirmed ${plural(n, "decision")}, like “${c.confirmed[0].title}”.`
 }
 

@@ -34,7 +34,7 @@ export function itemOf(c: Caught, act: CaughtActions): OverlayItem {
     return {
       id: c.id,
       level: "alert",
-      source: { face: me, agent: true, who: "Your Duet", what: tool ? "caught this in" : "caught this", tool },
+      source: { face: me, agent: true, who: "Your Bobbin", what: tool ? "caught this in" : "caught this", tool },
       title: c.alert ?? `Your decision clashes with ${name}’s.`,
       sides: [
         { label: ["Yours", time].filter(Boolean).join(" · "), text: c.title },
@@ -47,7 +47,7 @@ export function itemOf(c: Caught, act: CaughtActions): OverlayItem {
   return {
     id: c.id,
     level: "ask",
-    source: { face: me, agent: true, who: "Your Duet", what: tool ? "saved this guess from" : "saved this guess", tool },
+    source: { face: me, agent: true, who: "Your Bobbin", what: tool ? "saved this guess from" : "saved this guess", tool },
     title: c.ask ?? `Why ${lowerFirst(c.title)}?`,
     sides: [{ label: ["You said", time].filter(Boolean).join(" · "), text: c.title, note: "No reason yet." }],
     answers: [

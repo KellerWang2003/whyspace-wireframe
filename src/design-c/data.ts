@@ -103,7 +103,7 @@ export const SCENES: Scene[] = [
   { id: 3, day: "Tue", time: "10:12", viewer: "maya", app: "docs", title: "Maya shares PRD v2", handoff: "prd" },
   { id: 4, day: "Tue", time: "14:00", viewer: "jonas", app: "claude", title: "Jonas reads it in Slack, then Claude", handoff: "prd" },
   { id: 5, day: "Tue", time: "16:30", viewer: "tom", app: "github", title: "Tom opens the API pull request", handoff: "api" },
-  { id: 6, day: "Wed", time: "9:40", viewer: "lena", app: "slack", title: "Lena asks Sam's Duet, then shares the launch email", handoff: "email" },
+  { id: 6, day: "Wed", time: "9:40", viewer: "lena", app: "slack", title: "Lena asks Sam's Bobbin, then shares the launch email", handoff: "email" },
   { id: 7, day: "Wed", time: "15:00", viewer: "jonas", app: "figma", title: "Jonas marks the screens ready for dev", handoff: "screens" },
   { id: 8, day: "Thu", time: "10:00", viewer: "maya", app: "meet", title: "The talk about onboarding steps", talk: "steps" },
   { id: 9, day: "Thu", time: "16:00", viewer: "priya", app: "github", title: "Priya opens the empty states pull request", handoff: "empty" },

@@ -20,7 +20,7 @@ export type Jumpstart = { icon: React.ElementType; label: string }
 export const MODELS = ["Auto", "Claude Opus 5.5", "Claude Sonnet 5.5", "Claude Haiku 5.5"]
 export const ALL = "all"
 // Main design: the one AI is your Duet. Archived Design A keeps Ask Whyspace.
-export const NAME = DESIGN === "b" ? "Duet" : "Ask Whyspace"
+export const NAME = DESIGN === "b" ? "Bobbin" : "Ask Whyspace"
 
 export type ComposerControls = {
   attachments: Attachment[]

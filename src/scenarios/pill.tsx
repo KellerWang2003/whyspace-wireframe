@@ -57,7 +57,7 @@ function itemOf(app: AppSnapshot, r: Row): OverlayItem {
     return {
       id: r.id,
       level: "alert",
-      source: { face: me, agent: true, who: "Your Duet", what: tool ? "caught this in" : "caught this", tool },
+      source: { face: me, agent: true, who: "Your Bobbin", what: tool ? "caught this in" : "caught this", tool },
       title: mine && theirs ? clashTitle(mine, theirs) : `Your decision clashes with ${name}’s.`,
       sides: [
         { label: "Yours · just now", text: r.title },
@@ -71,7 +71,7 @@ function itemOf(app: AppSnapshot, r: Row): OverlayItem {
   return {
     id: r.id,
     level: "ask",
-    source: { face: me, agent: true, who: "Your Duet", what: tool ? "saved this guess from" : "saved this guess", tool },
+    source: { face: me, agent: true, who: "Your Bobbin", what: tool ? "saved this guess from" : "saved this guess", tool },
     title: DESK?.asks?.[r.id] ?? `Why ${lowerFirst(r.title)}?`,
     sides: [{ label: "You said · just now", text: r.title, note: "No reason yet." }],
     answers: [

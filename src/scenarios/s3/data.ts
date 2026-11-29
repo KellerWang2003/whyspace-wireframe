@@ -15,7 +15,7 @@ export const S3_LINES = [
   "Three more days. The sound still needs to go in.",
   "What changed in the app this week?",
 ]
-export const S3_LABELS = ["Say to Kelly", "Say to Christine", "Ask your Duet"]
+export const S3_LABELS = ["Say to Kelly", "Say to Christine", "Ask your Bobbin"]
 
 const yesterday = { when: "Wed Oct 28" }
 

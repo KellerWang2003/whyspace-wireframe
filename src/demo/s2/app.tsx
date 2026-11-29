@@ -107,7 +107,7 @@ function handled(s: State): HandledLine[] {
   return [
     ...now,
     { id: "y1", text: "You finished “Plan the promo video”", when: "Yesterday 9:40", who: "MC" },
-    { id: "y2", text: "Your Duet told Trevor the promo video is 15 seconds", when: "Yesterday 9:40", who: "MC", agent: true },
+    { id: "y2", text: "Your Bobbin told Trevor the promo video is 15 seconds", when: "Yesterday 9:40", who: "MC", agent: true },
     { id: "y3", text: "You took Trevor’s decision: change the brand color from red to blue", when: "Yesterday 9:22", who: "MC" },
   ]
 }

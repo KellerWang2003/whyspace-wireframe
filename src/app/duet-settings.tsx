@@ -23,7 +23,7 @@ function LevelSetting() {
   const { level } = useDuetState()
   return (
     <fieldset className="flex flex-col gap-3">
-      <legend className="mb-3 text-sm font-medium">When teammates ask your Duet</legend>
+      <legend className="mb-3 text-sm font-medium">When teammates ask your Bobbin</legend>
       <RadioGroup value={level} onValueChange={(v) => setLevel(v as Level)} className="gap-2">
         {LEVELS.map((l) => (
           <label
@@ -77,8 +77,8 @@ export function DuetSettingsRow({ className }: { className?: string }) {
       </DialogTrigger>
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
-          <DialogTitle>Duet settings</DialogTitle>
-          <DialogDescription className="sr-only">Choose how your Duet answers teammates.</DialogDescription>
+          <DialogTitle>Bobbin settings</DialogTitle>
+          <DialogDescription className="sr-only">Choose how your Bobbin answers teammates.</DialogDescription>
         </DialogHeader>
         <DuetSettings />
       </DialogContent>

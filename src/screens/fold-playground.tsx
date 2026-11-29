@@ -59,7 +59,7 @@ const EXCHANGES: Ex[] = [
 const answered = EXCHANGES.filter((x) => x.answer)
 
 const mine = (x: Ex) => x.owner === ME.id
-const duetName = (owner: string, lower = false) => (owner === ME.id ? (lower ? "your Duet" : "Your Duet") : `${first(owner)}’s Duet`)
+const duetName = (owner: string, lower = false) => (owner === ME.id ? (lower ? "your Bobbin" : "Your Bobbin") : `${first(owner)}’s Bobbin`)
 const nameOf = (id: string) => PEOPLE[id]?.name ?? id
 
 // ——— Shared pieces, drawn like the real chat (app/chats.tsx) ———
@@ -188,7 +188,7 @@ function Offer() {
     <div className="mt-2 flex gap-3 rounded-lg bg-muted/40 px-2 py-2">
       <PersonAvatar id={ME.id} agent className="size-8" />
       <div className="flex min-w-0 flex-1 flex-col items-start gap-2">
-        <div className="flex items-baseline gap-2"><span className="text-sm font-medium">Your Duet</span><span className="text-xs text-muted-foreground">Only you can see this</span></div>
+        <div className="flex items-baseline gap-2"><span className="text-sm font-medium">Your Bobbin</span><span className="text-xs text-muted-foreground">Only you can see this</span></div>
         <p className="text-sm">Your guess answers {first(TREVOR)} once you confirm it.</p>
         {d && (
           <span className="flex w-full max-w-md items-start gap-2 rounded-lg border bg-background px-3 py-2">
@@ -365,7 +365,7 @@ function V5() {
       <div className="mt-3 flex flex-col rounded-lg border">
         <button type="button" onClick={() => setAll(!all)} aria-expanded={all} className="flex items-center gap-3 rounded-lg px-3 py-2 text-left hover:bg-muted/50">
           <span className="flex -space-x-1.5">{owners.map((o) => <PersonAvatar key={o} id={o} agent className="size-6 rounded-full ring-2 ring-background" />)}</span>
-          <span className="flex-1 text-sm"><span className="font-medium">Duets answered {answered.length} questions</span></span>
+          <span className="flex-1 text-sm"><span className="font-medium">Bobbins answered {answered.length} questions</span></span>
           {all ? <ChevronDown className="size-4 text-muted-foreground" /> : <ChevronRight className="size-4 text-muted-foreground" />}
         </button>
         {all && (
@@ -711,7 +711,7 @@ export function FoldPlayground({ version = "1" }: { version?: string }) {
     return () => window.removeEventListener("keydown", onKey)
   }, [i])
   return (
-    <AppShell crumbs={[{ label: "Playground" }, { label: "Duet replies in chats" }]}>
+    <AppShell crumbs={[{ label: "Playground" }, { label: "Bobbin replies in chats" }]}>
       <div className="flex min-h-0 flex-1 flex-col gap-4 p-4">
         <ToggleGroup type="single" variant="outline" size="sm" value={VERSIONS[i][0]} onValueChange={(v) => v && navigate(`/playground/fold/${v}`)} className="flex-wrap">
           {VERSIONS.map(([id, label]) => <ToggleGroupItem key={id} value={id} className="px-3"><span className="text-muted-foreground">{id}</span>{label}</ToggleGroupItem>)}

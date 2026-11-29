@@ -157,7 +157,7 @@ export function ChoicesDemo({ pg }: { pg: string }) {
       <div className="flex flex-col gap-3">
         {tasks.map((t, i) => <label key={t.id} className="flex items-center gap-2.5 text-sm"><Checkbox defaultChecked={i === 1} />{t.title}</label>)}
       </div>
-      <RadioGroup defaultValue={LEVELS[0].value} aria-label="When teammates ask your Duet" className="gap-3">
+      <RadioGroup defaultValue={LEVELS[0].value} aria-label="When teammates ask your Bobbin" className="gap-3">
         {LEVELS.map((l) => <label key={l.value} className="flex items-center gap-2.5 text-sm"><RadioGroupItem value={l.value} id={`${pg}-${l.value}`} />{l.label}</label>)}
       </RadioGroup>
       <div className="flex flex-col gap-3">

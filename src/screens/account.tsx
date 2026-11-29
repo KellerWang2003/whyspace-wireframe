@@ -27,7 +27,7 @@ export function Account({ tab, none }: { tab: string; none?: boolean }) {
         <Tabs value={tab} onValueChange={(v) => navigate(`/account/${v}`)}>
           <TabsList>
             <TabsTrigger value="profile">Profile</TabsTrigger>
-            {DESIGN !== "a" && <TabsTrigger value="duet">Duet</TabsTrigger>}
+            {DESIGN !== "a" && <TabsTrigger value="duet">Bobbin</TabsTrigger>}
             <TabsTrigger value="ai-tools">My AI tools</TabsTrigger>
             <TabsTrigger value="notifications">Notifications</TabsTrigger>
           </TabsList>

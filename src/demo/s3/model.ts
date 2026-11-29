@@ -14,7 +14,7 @@ export const LINES = [
   "Yes. The posters go up on Monday, the video follows on launch day.",
   "What changed in the app this week?",
 ]
-export const LABELS = ["Say to Christine", "Ask your Duet"]
+export const LABELS = ["Say to Christine", "Ask your Bobbin"]
 
 export const CHRISTINE = { who: "CH", asked: "whether the posters go up before the video", when: "8:30", decision: "Put the posters up before the video" }
 export const KELLY = { who: "KL", asked: "whether the video uses the dot’s purr", when: "Yesterday 17:40", draft: "Yes, the plan adds the purr when the dot moves.", guess: "Add a purr when the dot moves in the video", hint: "The dot purrs in the app" }

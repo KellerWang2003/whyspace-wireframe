@@ -25,7 +25,7 @@ export function Rail({ viewer, projects, active, badge, onNav }: { viewer: Viewe
     <nav aria-label="Rail" className="flex w-12 shrink-0 flex-col items-center gap-1 border-r border-sidebar-border bg-sidebar py-2 text-sidebar-foreground">
       <RailButton label="Search" onClick={go("search")}><Search className="size-4" /></RailButton>
       <RailButton label="Today" active={active === "today"} badge={badge} onClick={go("today")}><Sun className="size-4" /></RailButton>
-      <RailButton label="Duet" active={active === "duet"} onClick={go("duet")}><Blend className="size-4" /></RailButton>
+      <RailButton label="Bobbin" active={active === "duet"} onClick={go("duet")}><Blend className="size-4" /></RailButton>
       <RailButton label="Projects" active={active === "projects"} onClick={go("projects")}><LayoutGrid className="size-4" /></RailButton>
       <div className="my-1 h-px w-6 shrink-0 bg-sidebar-border" />
       {projects.map((p) => (

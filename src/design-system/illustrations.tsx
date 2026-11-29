@@ -71,7 +71,7 @@ export function IllustrationsSection() {
       <Group title="Waiting">
         <Grid>
           <Tile label="Loading" where="Opening Whyspace"><LoadingRibbon className="w-full" /></Tile>
-          <Tile label="Duet is working" where="While your Duet thinks"><ThinkingLoop className="h-16 w-32" /></Tile>
+          <Tile label="Bobbin is working" where="While your Bobbin thinks"><ThinkingLoop className="h-16 w-32" /></Tile>
         </Grid>
       </Group>
     </>

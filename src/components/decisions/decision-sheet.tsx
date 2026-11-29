@@ -206,7 +206,7 @@ function DecisionBody({ decision: d, mode, onMode, onLeave, onClose }: { decisio
         }}>
           <Input value={reply} onChange={(e) => setReply(e.target.value)} placeholder="Reply…" className="h-8" />
           <Button type="submit" size="sm" variant="outline" disabled={!reply.trim()}>Reply</Button>
-          <Button type="button" size="sm" variant="ghost" className="text-muted-foreground" onClick={() => { onClose(); askWhyspace(`Why ${d.title.charAt(0).toLowerCase()}${d.title.slice(1)}?`, undefined, true) }}><Sparkles />{DESIGN === "b" ? "Ask Duet" : "Ask AI"}</Button>
+          <Button type="button" size="sm" variant="ghost" className="text-muted-foreground" onClick={() => { onClose(); askWhyspace(`Why ${d.title.charAt(0).toLowerCase()}${d.title.slice(1)}?`, undefined, true) }}><Sparkles />{DESIGN === "b" ? "Ask Bobbin" : "Ask AI"}</Button>
         </form>
       </Block>
     </div>

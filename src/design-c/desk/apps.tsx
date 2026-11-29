@@ -131,13 +131,13 @@ export function SlackWin({ handoff, live, back }: { handoff: Handoff; live: bool
           <SlackItem><Hash className="size-3.5" />design</SlackItem>
           <SlackItem><Hash className="size-3.5" />eng</SlackItem>
           <div className="mt-3 px-2 text-[11px] text-purple-200/70 uppercase">Direct messages</div>
-          {duet && <SlackItem active><span className="size-2 rounded-full bg-emerald-400" />Sam · Duet</SlackItem>}
+          {duet && <SlackItem active><span className="size-2 rounded-full bg-emerald-400" />Sam · Bobbin</SlackItem>}
           <SlackItem><span className="size-2 rounded-full bg-emerald-400" />Maya</SlackItem>
           <SlackItem><span className="size-2 rounded-full border border-purple-200/60" />Jonas</SlackItem>
         </nav>
         <div className="flex min-w-0 flex-1 flex-col">
           <div className="flex h-10 shrink-0 items-center gap-2 border-b border-black/10 px-4 text-[13px] font-semibold">
-            {duet ? <>Sam · Duet <span className="font-normal text-neutral-500">{PEOPLE_C.sam.away?.includes(s.scene) ? "Sam is away today · " : ""}answers from Sam’s calls</span></> : <><Hash className="size-4" />launch</>}
+            {duet ? <>Sam · Bobbin <span className="font-normal text-neutral-500">{PEOPLE_C.sam.away?.includes(s.scene) ? "Sam is away today · " : ""}answers from Sam’s calls</span></> : <><Hash className="size-4" />launch</>}
             <Star className="ml-auto size-3.5 text-neutral-400" />
           </div>
           <Bottom className="min-h-0 flex-1 overflow-y-auto px-5 py-4">
@@ -170,7 +170,7 @@ export function SlackWin({ handoff, live, back }: { handoff: Handoff; live: bool
               </div>
             )}
           </Bottom>
-          <div className="m-4 mt-0 h-10 shrink-0 rounded-md border border-neutral-300 px-3 text-[12px] leading-10 text-neutral-400">Message {duet ? "Sam · Duet" : "#launch"}</div>
+          <div className="m-4 mt-0 h-10 shrink-0 rounded-md border border-neutral-300 px-3 text-[12px] leading-10 text-neutral-400">Message {duet ? "Sam · Bobbin" : "#launch"}</div>
         </div>
         {duet && (
           <aside className="flex w-[360px] shrink-0 flex-col border-l border-black/10">
@@ -229,7 +229,7 @@ function Msg({ who, time, duet, children }: { who: string; time: string; duet?: 
     <div className="flex items-start gap-3">
       <Face id={who} className="size-8 rounded-md" />
       <div className="min-w-0 flex-1 text-[13px] leading-5">
-        <div className="flex items-baseline gap-2"><span className="font-semibold">{nameOf(who)}{duet && " · Duet"}</span>{duet && <span className="rounded bg-neutral-200 px-1 text-[10px] text-neutral-600">APP</span>}<span className="text-[11px] text-neutral-400">{time}</span></div>
+        <div className="flex items-baseline gap-2"><span className="font-semibold">{nameOf(who)}{duet && " · Bobbin"}</span>{duet && <span className="rounded bg-neutral-200 px-1 text-[10px] text-neutral-600">APP</span>}<span className="text-[11px] text-neutral-400">{time}</span></div>
         <div>{children}</div>
       </div>
     </div>

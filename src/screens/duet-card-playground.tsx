@@ -77,7 +77,7 @@ type Data = ReturnType<typeof useCard>
 function Head({ n }: { n: number }) {
   return (
     <p className="truncate">
-      <span className="font-medium">Duet</span>
+      <span className="font-medium">Bobbin</span>
       {n > 0 && <span className="text-muted-foreground tabular-nums"> decided {n} today</span>}
     </p>
   )
@@ -152,12 +152,12 @@ function NowFirst({ decided, today, chats, unsure }: Data) {
               <span className="line-clamp-2 leading-snug">{cap(latest.text)}</span>
             </>
           ) : (
-            <span className="font-medium">Duet</span>
+            <span className="font-medium">Bobbin</span>
           )}
       </div>
       {today.length > 0 && (
         <p className="flex items-center gap-1.5 border-t pt-2.5 text-xs">
-          <span className="tabular-nums"><span className="font-medium">Duet</span> decided {today.length} today</span>
+          <span className="tabular-nums"><span className="font-medium">Bobbin</span> decided {today.length} today</span>
           {unsure > 0 && <span className="text-muted-foreground tabular-nums">· {unsure} not sure</span>}
         </p>
       )}

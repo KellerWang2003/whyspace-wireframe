@@ -26,10 +26,10 @@ const EXPLORATIONS: Exploration[] = [
   {
     title: "A cohesive rail",
     when: "Nov 14",
-    tried: "From the professor's Week 8 feedback: gray line icons, plain colored project icons, two badge styles and a painted Duet read as four systems. Round 1 tried flat and painted washes, full paint, and washing the Duet too. Keller liked full paint but found it heavy, so round 2 tried it at three strengths.",
+    tried: "From the professor's Week 8 feedback: gray line icons, plain colored project icons, two badge styles and a painted Bobbin read as four systems. Round 1 tried flat and painted washes, full paint, and washing the Bobbin too. Keller liked full paint but found it heavy, so round 2 tried it at three strengths.",
     options: ["Full paint", "Middle", "Soft"],
     picked: "Middle",
-    outcome: "Projects in the rail are hand-cut painted tiles at 45% pigment with one ink for every icon, and the Duet face uses the same paint everywhere. Nav icons stay gray lines. Every badge is an ink count, projects included. The open tab follows the painted tile's or the Duet's outline.",
+    outcome: "Projects in the rail are hand-cut painted tiles at 45% pigment with one ink for every icon, and the Bobbin face uses the same paint everywhere. Nav icons stay gray lines. Every badge is an ink count, projects included. The open tab follows the painted tile's or the Bobbin's outline.",
     shots: [
       { src: img("rail-cohesion-2"), caption: "Round 2: Now, Full paint, Middle, Soft", wide: true },
       { src: img("rail-cohesion-1"), caption: "Round 1: Now, Flat wash, Painted wash, Full paint, All wash", wide: true },
@@ -47,10 +47,10 @@ const EXPLORATIONS: Exploration[] = [
   {
     title: "Illustrations",
     when: "Nov 11",
-    tried: "Started from Keller's painted sheet, then drew everything in code with the marker ribbon from Loading and the Duet loop. People drawn in code looked wrong, so people are painted in Figma AI with empty hands and the ribbon is drawn in code from the hand. Then we tried a person in every spot.",
+    tried: "Started from Keller's painted sheet, then drew everything in code with the marker ribbon from Loading and the Bobbin loop. People drawn in code looked wrong, so people are painted in Figma AI with empty hands and the ribbon is drawn in code from the hand. Then we tried a person in every spot.",
     options: ["A person everywhere", "A mix: a person only for people moments"],
     picked: "A mix: a person only for people moments",
-    outcome: "A person only when the moment is about you, your Duet or resting; the rest is just the ribbon, drawn in code, and moves. Each color has one meaning: rose for wrong or blocked, leaf for starting something, apricot for people and rest, sky for your Duet and AI tools. Invite people keeps its painted hands.",
+    outcome: "A person only when the moment is about you, your Bobbin or resting; the rest is just the ribbon, drawn in code, and moves. Each color has one meaning: rose for wrong or blocked, leaf for starting something, apricot for people and rest, sky for your Bobbin and AI tools. Invite people keeps its painted hands.",
     shots: [
       { src: img("illustrations-final"), caption: "The set", wide: true },
       { src: img("illustrations-people"), caption: "A person in every spot", wide: true },
@@ -214,9 +214,9 @@ const EXPLORATIONS: Exploration[] = [
     ],
   },
   {
-    title: "Duet replies in chats",
+    title: "Bobbin replies in chats",
     when: "Nov 11",
-    tried: "The Duet's answers in a chat folded away like a Slack thread reply, in twelve versions, with the reason one click away.",
+    tried: "The Bobbin's answers in a chat folded away like a Slack thread reply, in twelve versions, with the reason one click away.",
     options: ["Versions 1 to 12"],
     picked: "Version 10",
     shots: [
@@ -225,9 +225,9 @@ const EXPLORATIONS: Exploration[] = [
     ],
   },
   {
-    title: "Duet faces",
+    title: "Bobbin faces",
     when: "Nov 11",
-    tried: "Every Duet gets its own face, made from the brand's painting, that each person can change.",
+    tried: "Every Bobbin gets its own face, made from the brand's painting, that each person can change.",
     options: ["Painted pebble", "Two strands", "Ink doodle"],
     picked: "Painted pebble",
     shots: [{ src: img("faces"), caption: "Painted pebble, Two strands, Ink doodle", wide: true }],
@@ -269,7 +269,7 @@ const EXPLORATIONS: Exploration[] = [
   {
     title: "Confidence marker",
     when: "Nov 10",
-    tried: "Three ways to show how sure the Duet was about what it answered or decided for you.",
+    tried: "Three ways to show how sure the Bobbin was about what it answered or decided for you.",
     options: ["Meter", "Words", "Decision marks"],
     picked: "Meter",
     shots: [{ src: img("confidence"), caption: "Meter, Words, Decision marks", wide: true }],

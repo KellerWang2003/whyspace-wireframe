@@ -50,7 +50,7 @@ export function RailPlayground() {
         <nav aria-label="Rail" className={RAIL}>
           <RailItem label="Search" hint="⌘K" onClick={() => setSearchOpen(true)}><Search className="size-4" /></RailItem>
           <RailItem label="Today" active={tab === "today"} badge={needs} onClick={() => setTab("today")}><DateGlyph day={new Date(dateOfDay(todayDay())).getDate()} /></RailItem>
-          <RailItem label="Duet" active={tab === "duet"} onClick={() => setTab("duet")}><Blend className="size-4" /></RailItem>
+          <RailItem label="Bobbin" active={tab === "duet"} onClick={() => setTab("duet")}><Blend className="size-4" /></RailItem>
           <RailItem label="Chats" active={tab === "chats"} badge={unread} onClick={() => setTab("chats")}><MessageCircle className="size-4" /></RailItem>
           <RailItem label="Projects" active={tab === "projects"} onClick={() => setTab("projects")}><LayoutGrid className="size-4" /></RailItem>
           <div className="mx-1.5 my-1 h-px shrink-0 bg-sidebar-border" />
@@ -71,7 +71,7 @@ export function RailPlayground() {
 
       <main className="min-w-0 flex-1 overflow-y-auto">
         {tab === "today" ? <TodayPage /> : (
-          <Page title={project?.name ?? { duet: "Duet", chats: "Chats", projects: "Projects" }[tab] ?? ""} mark={project && <ProjectMark project={project.id} className="size-9 rounded-lg" />} />
+          <Page title={project?.name ?? { duet: "Bobbin", chats: "Chats", projects: "Projects" }[tab] ?? ""} mark={project && <ProjectMark project={project.id} className="size-9 rounded-lg" />} />
         )}
       </main>
     </div>

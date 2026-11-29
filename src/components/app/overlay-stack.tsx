@@ -232,7 +232,7 @@ const SentNote = ({ name }: { name: string }) => <p className="mt-2 text-[11px] 
 const DuetName = ({ ask }: { ask: ReplyProps["ask"] }) => (
   <span className="flex min-w-0 items-center gap-1.5 text-[11px] leading-4 text-muted-foreground">
     <PersonAvatar id={ask.face} agent className="size-4 shrink-0" />
-    <span><span className="font-medium text-foreground">{ask.name}’s Duet</span> answers for {ask.name}</span>
+    <span><span className="font-medium text-foreground">{ask.name}’s Bobbin</span> answers for {ask.name}</span>
   </span>
 )
 
