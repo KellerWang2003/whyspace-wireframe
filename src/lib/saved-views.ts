@@ -7,8 +7,8 @@ import { useState } from 'react'
 export type SavedView<F> = { id: string; name: string; filters: F; sort: { key: string; dir: 'asc' | 'desc' } | null; locked?: boolean }
 
 const KEY = 'whyspace.views'
-// Starting view names that changed (Tasks became Knots, Nov 14 2026).
-const RENAMED: Record<string, string> = { "My open tasks": "My open knots", Done: "Tied" }
+// Starting view names that changed (Tasks became Knots on Nov 14 2026, and Tasks again on Dec 5).
+const RENAMED: Record<string, string> = { "My open knots": "My open tasks", Tied: "Done" }
 
 function load<F>(scope: string, seed: SavedView<F>[], blank: F): SavedView<F>[] {
   try {
